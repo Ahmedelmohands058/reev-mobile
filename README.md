@@ -1,14 +1,10 @@
 # REEV
 
-<div align="center">
-  <img src="assets/reev-wordmark.png" alt="REEV" width="240" />
-</div>
-
 **Status:** Active Development (Experimental / Pre-release) · **Source Availability:** Core repository is private during active development (available to reviewers on request) · **License:** [Apache-2.0](LICENSE) · **Maintainer:** [@Ahmedelmohands058](https://github.com/Ahmedelmohands058)
 
 **REEV is a mobile-first local AI agent harness that runs an autonomous coding and tool-use runtime directly on Android devices—requiring no dedicated backend server while keeping LLM providers pluggable via your own API keys.**
 
-> **Repository Notice:** This public repository hosts the project overview, architecture summary, and verified mobile previews for **REEV**. The full implementation repository (`Ahmedelmohands058/REEV`) remains **private** while active development and on-device benchmarking are underway; research/program reviewers can request read access via [GitHub Issues](../../issues).
+> **Repository Notice:** This public repository hosts the project overview and architecture summary for **REEV**. The full implementation repository (`Ahmedelmohands058/REEV`) remains **private** while active development and on-device benchmarking are underway; research/program reviewers can request read access via [GitHub Issues](../../issues).
 
 ---
 
@@ -35,12 +31,6 @@ Most mobile AI apps are thin chat clients tethered to remote agent servers. REEV
 | **Agent Harness & Server** | On-device Node.js (`NodeRuntimeSupervisor`) | HTTP/WebSocket server, `node:sqlite` session store, permissions, MCP, skills |
 | **Execution Sandbox** | On-device bionic toolchain + Debian `proot` | Local file operations, shell commands, `git`, and developer tooling |
 | **LLM Inference** | External / User-configured API | Pluggable model calls using user-supplied API keys (Kimi, OpenAI, Anthropic, Gemini, etc.) |
-
-### Mobile Preview (430×800 Viewport Verification)
-
-| Chat Workspace | Model Provider Settings | Active Agent Tool Execution |
-| --- | --- | --- |
-| ![REEV Chat Home](assets/01-chat-home.png) | ![REEV Model Settings](assets/05-settings-model.png) | ![REEV Conversation](assets/06-conversation-430.png) |
 
 ---
 
